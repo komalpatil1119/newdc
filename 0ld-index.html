@@ -1,0 +1,1358 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home - Nexus Strategic Ventures</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+   
+   
+</head>
+
+<body>
+<style>
+:root {
+    --dark: #030914;
+    --blue: #07172c;
+    --gold: #d6a84f;
+    --white: #ffffff;
+    --text: #d7dce5;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #fff;
+    color: #111;
+}
+
+a {
+    text-decoration: none;
+}
+
+/* HEADER */
+.main-header {
+    background: #030914;
+    padding: 0px 0;
+    border-bottom: 1px solid rgba(214,168,79,0.35);
+    position: sticky;
+    top: 0;
+    z-index: 999;
+}
+
+.logo img{
+   width: 190px;
+}
+
+.navbar-nav .nav-link {
+    color: #fff;
+    font-size: 13px;
+    font-weight: 600;
+    margin: 0 6px;
+}
+.navbar-nav .nav-link.active{
+    color: #d6a84f !important;
+}
+.navbar-nav .nav-link:hover,
+.navbar-nav .nav-link.active {
+    color: var(--gold);
+}
+
+.partner-btn {
+    border: 1px solid var(--gold);
+    color: var(--gold);
+    padding: 10px 16px;
+    border-radius: 4px;
+    font-size: 12px;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.navbar-toggler {
+    border: 1px solid var(--gold);
+}
+
+.navbar-toggler i {
+    color: #fff;
+    font-size: 24px;
+}
+
+/* HERO */
+.hero-section {
+    background:
+        linear-gradient(90deg, rgba(3,9,20,0.98) 0%, rgba(3,9,20,0.85) 42%, rgba(3,9,20,0.35) 100%),
+        url("https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=1600&q=80");
+    background-size: cover;
+    background-position: center;
+    color: #fff;
+    padding: 45px 0 20px;
+}
+
+.hero-label {
+    color: var(--gold);
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    margin-bottom: 16px;
+}
+
+.hero-title {
+    font-family: Georgia, serif;
+    font-size: 54px;
+    line-height: 1.1;
+    font-weight: 700;
+    max-width: 720px;
+}
+
+.hero-title span {
+    color: var(--gold);
+}
+
+.hero-desc {
+    color: var(--text);
+    max-width: 550px;
+    font-size: 17px;
+    line-height: 1.7;
+    margin: 20px 0;
+}
+
+.btn-gold {
+    background: var(--gold);
+    color: #111;
+    font-weight: 700;
+    padding: 12px 22px;
+    border-radius: 4px;
+    display: inline-block;
+    margin-right: 12px;
+    text-decoration: none;
+}
+
+.btn-outline-gold {
+    border: 1px solid var(--gold);
+    color: #fff;
+    font-weight: 700;
+    padding: 12px 22px;
+    border-radius: 4px;
+    display: inline-block;
+    text-decoration: none;
+}
+
+.hero-feature-box {
+    margin-top: 28px;
+    border: 1px solid rgba(214,168,79,0.35);
+    border-radius: 10px;
+    background: rgba(3,9,20,0.8);
+    padding: 18px;
+}
+
+.hero-feature {
+    display: flex;
+    gap: 14px;
+    align-items: flex-start;
+    color: #fff;
+}
+
+.hero-feature i {
+    width: 54px;
+    height: 54px;
+    border: 1px solid var(--gold);
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+    color: var(--gold);
+    font-size: 24px;
+    flex-shrink: 0;
+}
+.i2 i {
+    width: 54px;
+    height: 54px;
+    border: 1px solid #ffffff;
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+    color: #ffffff;
+    font-size: 24px;
+    flex-shrink: 0;
+}
+.hero-feature span{
+    font-size: 12px;
+}
+.hero-feature h5 {
+    font-size: 16px;
+    margin: 0;
+    color: var(--gold);
+}
+
+.hero-feature p {
+    margin: 2px 0 0;
+    color: #d8d8d8;
+    font-size: 11px;
+}
+
+/* COMMON */
+.section-padding {
+    padding: 55px 0;
+}
+
+.section-title {
+    font-family: Georgia, serif;
+    font-size: 32px;
+    font-weight: 700;
+    text-align: center;
+    color: #0c1b34;
+    margin-bottom: 8px;
+}
+
+.section-subtitle {
+    text-align: center;
+    color: #444;
+    margin-bottom: 28px;
+}
+
+/* WHY PLATFORM */
+.why-card {
+    background: #fff;
+    border: 1px solid #eee;
+    border-radius: 12px;
+    padding: 28px;
+    height: 100%;
+    text-align: center;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.06);
+}
+
+.why-card.problem {
+    background: #fff7f5;
+}
+
+.why-card.gap {
+    background: #fffaf0;
+}
+
+.why-card.solution {
+    background: #f7fff9;
+}
+
+.why-card h4 {
+    font-size: 17px;
+    font-weight: 800;
+    color: #8a2d23;
+    margin-bottom: 20px;
+}
+
+.why-card.gap h4 {
+    color: #9b6a00;
+}
+
+.why-card.solution h4 {
+    color: #165c31;
+}
+
+.circle-icons {
+    width: 190px;
+    height: 190px;
+    border: 1px dashed #b7b7b7;
+    border-radius: 50%;
+    margin: 0 auto 18px;
+    display: grid;
+    place-items: center;
+    position: relative;
+}
+
+.circle-icons i {
+    font-size: 34px;
+    color: #0c1b34;
+}
+
+.why-list {
+    text-align: left;
+    margin: 0;
+    padding-left: 18px;
+    color: #333;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+/* PLATFORM MODEL */
+.clsbordertop {
+    margin-top: 25px;
+    border: 1px solid #d8d8d8;
+    border-radius: 6px;
+    position: relative;
+    padding: 38px 15px 22px;
+}
+
+/* title border वर center मध्ये */
+.section-title1 {
+    width: fit-content;
+    background: #fff !important;
+    margin: 0 auto -18px !important;
+    padding: 0 35px;
+    z-index: 2;
+    position: relative;
+    font-family: Georgia, serif;
+    font-size: 26px;
+    font-weight: 700;
+    color: #101b35;
+}
+
+/* title side golden lines */
+.section-title1::before,
+.section-title1::after {
+    content: "";
+    position: absolute;
+    top: 44%;
+    width: 120px;
+    height: 1px;
+    background: #c49a45;
+}
+
+.section-title1::before {
+    right: 100%;
+}
+
+.section-title1::after {
+    left: 100%;
+}
+
+.model-card {
+    text-align: center;
+    padding: 10px 12px;
+    position: relative;
+}
+
+/* arrows between cards */
+.model-card::after {
+    content: "→";
+    position: absolute;
+    top: 40px;
+    right: -20px;
+    font-size: 38px;
+    color: #1d3f63;
+    font-weight: 300;
+}
+
+.clsbordertop > div:last-child .model-card::after {
+    display: none;
+}
+
+.model-icon {
+    width: 78px;
+    height: 78px;
+    border-radius: 50%;
+    color: #fff;
+    display: grid;
+    place-items: center;
+    font-size: 32px;
+    margin: 0 auto 16px;
+    border: 3px solid rgba(255,255,255,0.5);
+    box-shadow: inset 0 0 12px rgba(255,255,255,0.25), 0 4px 10px rgba(0,0,0,0.25);
+}
+
+/* individual icon colors like image */
+.clsbordertop > div:nth-child(1) .model-icon {
+    background: #061936;
+}
+
+.clsbordertop > div:nth-child(2) .model-icon {
+    background: #06496c;
+}
+
+.clsbordertop > div:nth-child(3) .model-icon {
+    background: #087070;
+}
+
+.clsbordertop > div:nth-child(4) .model-icon {
+    background: #5b7c18;
+}
+
+.clsbordertop > div:nth-child(5) .model-icon {
+    background: #a56b0b;
+}
+
+.model-card h5 {
+    font-size: 16px;
+    font-weight: 800;
+    color: #0c1b34;
+    margin-bottom: 8px;
+}
+
+.clsbordertop > div:nth-child(3) .model-card h5 {
+    color: #087070;
+}
+
+.clsbordertop > div:nth-child(4) .model-card h5 {
+    color: #5b7c18;
+}
+
+.clsbordertop > div:nth-child(5) .model-card h5 {
+    color: #a56b0b;
+}
+
+.model-card p {
+    font-size: 14px;
+    color: #333;
+    margin: 0 auto;
+    max-width: 160px;
+    line-height: 1.5;
+}
+
+/* mobile */
+@media (max-width: 767px) {
+    .section-title1 {
+        font-size: 22px;
+        padding: 0 15px;
+    }
+
+    .section-title1::before,
+    .section-title1::after {
+        display: none;
+    }
+
+    .clsbordertop {
+        padding-top: 30px;
+    }
+
+    .model-card::after {
+        display: none;
+    }
+}
+
+/* SECTORS */
+.info-box {
+    border: 1px solid #d8d8d8;
+    border-radius: 8px;
+    padding: 18px 16px 0;
+    height: 100%;
+    background: #fff;
+}
+
+.info-box .section-title {
+    font-size: 17px !important;
+    font-weight: 800;
+    color: #0c1b34;
+    margin-bottom: 22px;
+    text-align: center;
+    font-family: Arial, sans-serif;
+}
+
+/* icon cards */
+.small-icon-card {
+    text-align: center;
+    padding: 0;
+    position: relative;
+    min-height: 125px;
+}
+
+/* vertical divider */
+.small-icon-card:not(:last-child)::after {
+    content: "";
+    position: absolute;
+    right: 0;
+    top: 8px;
+    width: 1px;
+    height: 88px;
+    background: #e3e3e3;
+}
+
+.small-icon-card i {
+    font-size: 36px;
+    color: #0c1b34;
+    margin-bottom: 10px;
+    display: block;
+}
+
+.small-icon-card h6 {
+    font-size: 11px;
+    font-weight: 700;
+    color: #0c1b34;
+    line-height: 1.35;
+    margin: 0;
+}
+
+/* bottom capital row */
+.bottom-icon-card {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 14px;
+    padding: 1px 0 8px;
+    border-top: 1px solid #d8d8d8;
+    margin-top: 4px;
+}
+
+.bottom-icon-card i {
+    font-size: 34px;
+    color: #0c1b34;
+}
+
+.bottom-icon-card h6 {
+    font-size: 18px;
+    font-weight: 700;
+    color: #0c1b34;
+    margin: 0;
+}
+
+/* outcomes box text */
+.info-box .small-icon-card p {
+    font-size: 12px;
+    line-height: 1.5;
+    margin: 8px 0 0;
+    color: #333;
+}
+/* PLATFORM FOCUS SECTORS */
+
+.info-box:first-child .small-icon-card:nth-child(1) i {
+    color: #0c1b34; /* deep navy blue */
+}
+
+.info-box:first-child .small-icon-card:nth-child(2) i {
+    color: #0c1b34; /* same navy */
+}
+
+.info-box:first-child .small-icon-card:nth-child(3) i {
+    color: #2f6f55; /* green */
+}
+
+.info-box:first-child .small-icon-card:nth-child(4) i {
+    color: #6d9f3a; /* green light */
+}
+
+.info-box:first-child .small-icon-card:nth-child(5) i {
+    color: #4c5a6a; /* grey-blue */
+}
+
+.info-box:first-child .small-icon-card:nth-child(6) i {
+    color: #2f6f55; /* green */
+}
+
+/* bottom */
+.bottom-icon-card i {
+    color: #0c1b34;
+}
+
+
+/* PLATFORM OUTCOMES */
+
+.col-lg-6:nth-child(2) .small-icon-card:nth-child(1) i {
+    color: #0c1b34; /* strong navy graph */
+}
+
+.col-lg-6:nth-child(2) .small-icon-card:nth-child(2) i {
+    color: #2f6f55; /* green */
+}
+
+.col-lg-6:nth-child(2) .small-icon-card:nth-child(3) i {
+    color: #b07a1d; /* gold */
+}
+
+.col-lg-6:nth-child(2) .small-icon-card:nth-child(4) i {
+    color: #0c1b34; /* navy globe */
+}
+/* mobile */
+@media (max-width: 767px) {
+    .small-icon-card {
+        min-height: 115px;
+    }
+
+    .small-icon-card:not(:last-child)::after {
+        display: none;
+    }
+
+    .bottom-icon-card h6 {
+        font-size: 15px;
+    }
+}
+
+/* TRUST */
+.trust-section {
+    background: #06152a;
+    color: #fff;
+    border-radius: 8px;
+    padding: 28px;
+}
+
+.trust-item {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    text-align: center;
+}
+.trust-item span{
+    font-size: 12px;
+}
+.trust-item i {
+    color: var(--gold);
+    font-size: 28px;
+}
+.trust-section h5{
+    text-align: center;
+    margin-bottom: 20px;
+    text-transform: uppercase;
+}
+.quote {
+    border-left: 2px solid var(--gold);
+    padding-left: 28px;
+    font-family: Georgia, serif;
+    font-size: 22px;
+    color: #fff;
+}
+.quote span{
+    font-size: 14px;
+    color: #d6a84f;
+}
+/* CTA TOP */
+.bottom-cta {
+    background:
+        linear-gradient(rgba(3, 8, 18, 0.90), rgba(3, 8, 18, 0.94)),
+        url("https://images.unsplash.com/photo-1518005020951-eccb494ad742?auto=format&fit=crop&w=1600&q=80");
+    background-size: cover;
+    background-position: center;
+    color: #fff;
+    padding: 28px 0 24px;
+    border-bottom: 1px solid rgba(213, 162, 65, 0.75);
+}
+
+.bottom-cta h2 {
+    font-family: Georgia, serif;
+    font-size: 32px;
+    line-height: 1.15;
+    margin-bottom: 8px;
+    color: #fff;
+}
+
+.bottom-cta p {
+    margin: 0;
+    font-size: 16px;
+    color: #fff;
+}
+
+.btn-gold,
+.btn-outline-gold {
+    display: inline-block;
+    padding: 13px 28px;
+    border-radius: 4px;
+    font-size: 14px;
+    font-weight: 700;
+    text-decoration: none;
+    letter-spacing: .5px;
+    margin-left: 12px;
+}
+
+.btn-gold {
+    background: var(--gold);
+    color: #111;
+    border: 1px solid var(--gold);
+}
+
+.btn-outline-gold {
+    background: transparent;
+    color: #fff;
+    border: 1px solid var(--gold);
+}
+
+.btn-gold i,
+.btn-outline-gold i {
+    margin-left: 12px;
+}
+
+/* FOOTER */
+.footer {
+    background: #020812;
+    color: var(--text);
+    padding: 28px 0 12px;
+}
+
+.footer-main {
+    padding-bottom: 18px;
+}
+
+.footer-col {
+    border-right: 1px solid rgba(255, 255, 255, 0.12);
+    padding-left: 24px;
+    padding-right: 24px;
+}
+
+.footer-col:first-child {
+    padding-left: 12px;
+}
+
+.footer h5 {
+    color: #fff;
+    font-size: 14px;
+    font-weight: 700;
+    margin-bottom: 16px;
+}
+
+.footer a {
+    display: block;
+    color: var(--text);
+    text-decoration: none;
+    font-size: 14px;
+    margin-bottom: 10px;
+    transition: .3s;
+}
+
+.footer a:hover {
+    color: var(--gold);
+}
+
+.footer p {
+    font-size: 14px;
+    line-height: 1.55;
+    margin-bottom: 12px;
+}
+
+/* LOGO */
+.footer-logo img {
+    max-width: 155px;
+    margin-bottom: 12px;
+}
+
+/* QUICK LINKS TWO COLUMN */
+.quick-links {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 38px;
+}
+
+/* SOCIAL ICONS */
+.social-icons {
+    display: flex;
+    gap: 10px;
+    margin-top: 14px;
+}
+
+.social-icons a {
+    width: 34px;
+    height: 34px;
+    border: 1px solid rgba(255,255,255,0.65);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #fff;
+    margin: 0;
+}
+
+.social-icons a i {
+    color: #fff;
+    font-size: 15px;
+}
+
+.social-icons a:hover {
+    border-color: var(--gold);
+    background: var(--gold);
+}
+
+.social-icons a:hover i {
+    color: #111;
+}
+
+/* CONTACT */
+.contact-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+}
+
+.contact-item i {
+    color: var(--gold);
+    font-size: 15px;
+    min-width: 18px;
+    margin-top: 4px;
+}
+
+/* SUBSCRIBE */
+.subscribe-btn {
+    display: inline-block !important;
+    border: 1px solid var(--gold);
+    color: var(--gold) !important;
+    padding: 11px 28px;
+    border-radius: 4px;
+    font-weight: 700;
+    margin-top: 8px;
+}
+
+.subscribe-btn:hover {
+    background: var(--gold);
+    color: #111 !important;
+}
+
+/* BOTTOM */
+.footer-bottom {
+    border-top: 1px solid rgba(255,255,255,0.10);
+    padding-top: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.footer-bottom p {
+    margin: 0;
+    font-size: 13px;
+}
+
+.footer-bottom div {
+    display: flex;
+    gap: 18px;
+    align-items: center;
+}
+
+.footer-bottom a,
+.footer-bottom span {
+    color: var(--text);
+    font-size: 13px;
+    margin: 0;
+}
+
+/* RESPONSIVE */
+@media (max-width: 991px) {
+    .bottom-cta {
+        text-align: center;
+        padding: 35px 0;
+    }
+
+    .bottom-cta h2 {
+        font-size: 28px;
+    }
+
+    .bottom-cta .text-lg-end {
+        text-align: center !important;
+        margin-top: 18px;
+    }
+
+    .btn-gold,
+    .btn-outline-gold {
+        margin: 6px;
+    }
+
+    .footer-col {
+        border-right: 0;
+        border-bottom: 1px solid rgba(255,255,255,0.10);
+        padding: 20px 15px;
+    }
+
+    .footer-col.border-0 {
+        border-bottom: 0 !important;
+    }
+
+    .footer-bottom {
+        flex-direction: column;
+        gap: 10px;
+        text-align: center;
+    }
+}
+
+@media (max-width: 575px) {
+    .bottom-cta h2 {
+        font-size: 24px;
+    }
+
+    .bottom-cta p {
+        font-size: 14px;
+    }
+
+    .btn-gold,
+    .btn-outline-gold {
+        width: 100%;
+        margin: 7px 0;
+        text-align: center;
+    }
+
+    .quick-links {
+        grid-template-columns: 1fr 1fr;
+        gap: 20px;
+    }
+
+    .footer {
+        text-align: left;
+    }
+
+    .footer-bottom div {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 10px;
+    }
+}
+
+/* MOBILE */
+@media (max-width: 991px) {
+    .hero-title {
+        font-size: 38px;
+    }
+
+    .hero-section {
+        padding: 40px 0 24px;
+    }
+
+    .partner-btn {
+        display: inline-block;
+        margin-top: 10px;
+    }
+
+    .hero-feature {
+        margin-bottom: 18px;
+    }
+
+    .quote {
+        margin-top: 25px;
+        font-size: 18px;
+    }
+}
+
+@media (max-width: 767px) {
+    .main-header {
+        padding: 10px 0;
+    }
+
+    .logo {
+        font-size: 24px;
+    }
+
+    .hero-section {
+        background:
+            linear-gradient(rgba(3,9,20,0.85), rgba(3,9,20,0.92)),
+            url("https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=900&q=80");
+        background-size: cover;
+        background-position: center;
+    }
+
+    .hero-label {
+        font-size: 12px;
+    }
+
+    .hero-title {
+        font-size: 31px;
+    }
+
+    .hero-desc {
+        font-size: 15px;
+    }
+
+    .btn-gold,
+    .btn-outline-gold {
+        width: 48%;
+        text-align: center;
+        margin: 0 0 12px;
+    }
+
+    .btn-gold, .btn-outline-gold {
+        padding: 13px 10px;
+    }
+    .section-padding {
+        padding: 38px 0;
+    }
+
+    .section-title {
+        font-size: 26px;
+    }
+
+    .why-card {
+        padding: 22px;
+    }
+
+    .circle-icons {
+        width: 150px;
+        height: 150px;
+    }
+
+   
+    .bottom-cta h2 {
+        font-size: 28px;
+    }
+
+    .trust-section {
+        padding: 22px;
+    }
+
+    .trust-item {
+        margin-bottom: 14px;
+    }
+}
+</style>
+<header class="main-header">
+    <nav class="navbar navbar-expand-lg p-0">
+        <div class="container">
+            <a class="navbar-brand logo p-0" href="index.html">
+                <img src="images/logo.jpg" class="img-fluid" alt="logo">
+            </a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainMenu">
+                <i class="bi bi-list"></i>
+            </button>
+
+            <div class="collapse navbar-collapse" id="mainMenu">
+                <ul class="navbar-nav ms-auto align-items-lg-center">
+                    <li class="nav-item"><a class="nav-link active" href="#">HOME</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">ABOUT US</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">PLATFORM</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">SECTORS</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">INVESTORS</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">INSIGHTS</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">CAREERS</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">CONTACT</a></li>
+                    <li class="nav-item"><a class="partner-btn" href="#">PARTNER WITH NSV <i class="bi bi-arrow-right"></i></a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+</header>
+
+<section class="hero-section">
+    <div class="container">
+        <div class="hero-label">BUILDING PLATFORMS. CREATING IMPACT.</div>
+
+        <h1 class="hero-title">
+            We Orchestrate Policy, Capital & Execution to Build
+            <span>India’s Infrastructure Future.</span>
+        </h1>
+
+        <p class="hero-desc">
+            NSV integrates fragmented ecosystems to create scalable, investable, and future-ready infrastructure platforms.
+        </p>
+
+        <div>
+            <a href="#" class="btn-gold">EXPLORE PLATFORM <i class="bi bi-arrow-right"></i></a>
+            <a href="#" class="btn-outline-gold">ABOUT NSV <i class="bi bi-arrow-right"></i></a>
+        </div>
+
+        <div class="hero-feature-box">
+            <div class="row g-4">
+                <div class="col-lg col-md-4 col-12">
+                    <div class="hero-feature i2">
+                        <i class="bi bi-bank"></i>
+                        <div>
+                            <span>Policy Aligned</span>
+                            <h5>Opportunities</h5>
+                            <p>Access to priority infrastructure pipelines</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg col-md-4 col-12">
+                    <div class="hero-feature">
+                        <i class="bi bi-coin"></i>
+                        <div>
+                            <span>Institutional</span>
+                            <h5>Capital Access</h5>
+                            <p>Mobilizing long-term institutional investments</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg col-md-4 col-12">
+                    <div class="hero-feature i2">
+                        <i class="bi bi-people"></i>
+                        <div>
+                            <span>Execution</span>
+                            <h5>Ecosystem</h5>
+                            <p>Consortium-driven delivery excellence</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg col-md-4 col-12">
+                    <div class="hero-feature">
+                        <i class="bi bi-graph-up-arrow"></i>
+                        <div>
+                            <span>Platform-Based</span>
+                            <h5>Scalability</h5>
+                            <p>Repeatable models with sustainable impact</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg col-md-4 col-12">
+                    <div class="hero-feature i2">
+                        <i class="bi bi-globe"></i>
+                        <div>
+                            <span>National-Building</span>
+                            <h5>Impact</h5>
+                            <p>Building infrastructure for generations</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<section class="section-padding">
+    <div class="container">
+        <h2 class="section-title">WHY THIS PLATFORM EXISTS</h2>
+        <p class="section-subtitle">Bridging the critical gaps in India’s infrastructure ecosystem</p>
+
+        <div class="row g-4">
+            <div class="col-md-4">
+                <div class="why-card problem">
+                    <h4>THE PROBLEM: FRAGMENTED ECOSYSTEM</h4>
+                    <div class="circle-icons">
+                        <i class="bi bi-diagram-3"></i>
+                    </div>
+                    <ul class="why-list">
+                        <li>Policy, capital and execution operate in silos</li>
+                        <li>Delays, inefficiencies and cost overruns</li>
+                        <li>Capital leakage and suboptimal outcomes</li>
+                        <li>Project-level thinking limits scale</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="why-card gap">
+                    <h4>THE GAP: MISSING LAYER</h4>
+                    <div class="circle-icons">
+                        <i class="bi bi-puzzle"></i>
+                    </div>
+                    <ul class="why-list">
+                        <li>No unified orchestration platform</li>
+                        <li>No lifecycle integration</li>
+                        <li>No scalable infrastructure model</li>
+                        <li>No alignment across stakeholders</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="why-card solution">
+                    <h4>THE SOLUTION: NSV PLATFORM</h4>
+                    <div class="circle-icons">
+                        <i class="bi bi-stars"></i>
+                    </div>
+                    <ul class="why-list">
+                        <li>Aligns policy with capital</li>
+                        <li>Structures scalable platforms</li>
+                        <li>Integrates execution ecosystems</li>
+                        <li>Unlocks institutional capital</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="section-padding pt-0">
+    <div class="container">
+        <h2 class="section-title section-title1">THE NSV PLATFORM MODEL</h2>
+
+        <div class="row clsbordertop g-3">
+            <div class="col-lg col-md-4 col-6">
+                <div class="model-card">
+                    <div class="model-icon"><i class="bi bi-bullseye"></i></div>
+                    <h5>1. ORIGINATION</h5>
+                    <p>Policy-aligned opportunity creation</p>
+                </div>
+            </div>
+            <div class="col-lg col-md-4 col-6">
+                <div class="model-card">
+                    <div class="model-icon"><i class="bi bi-file-earmark-text"></i></div>
+                    <h5>2. STRUCTURING</h5>
+                    <p>PPP structuring, risk allocation</p>
+                </div>
+            </div>
+            <div class="col-lg col-md-4 col-6">
+                <div class="model-card">
+                    <div class="model-icon"><i class="bi bi-bank"></i></div>
+                    <h5>3. CAPITAL</h5>
+                    <p>Institutional capital mobilization</p>
+                </div>
+            </div>
+            <div class="col-lg col-md-4 col-6">
+                <div class="model-card">
+                    <div class="model-icon"><i class="bi bi-people"></i></div>
+                    <h5>4. EXECUTION</h5>
+                    <p>Consortium-driven project management</p>
+                </div>
+            </div>
+            <div class="col-lg col-md-4 col-12">
+                <div class="model-card">
+                    <div class="model-icon"><i class="bi bi-graph-up-arrow"></i></div>
+                    <h5>5. PLATFORM</h5>
+                    <p>Scalable, repeatable infrastructure platforms</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="section-padding pt-0">
+    <div class="container">
+        <div class="row g-4">
+            <div class="col-lg-6">
+                <div class="info-box">
+                    <h3 class="section-title fs-4">PLATFORM FOCUS SECTORS</h3>
+                    <div class="row">
+                        <div class="col-4 col-md-2 small-icon-card"><i class="bi bi-cpu"></i><h6>AI-Enabled Digital Infrastructure</h6></div>
+                        <div class="col-4 col-md-2 small-icon-card"><i class="bi bi-server"></i><h6>AI Data Centers</h6></div>
+                        <div class="col-4 col-md-2 small-icon-card"><i class="bi bi-signpost"></i><h6>Infrastructure & Mobility</h6></div>
+                        <div class="col-4 col-md-2 small-icon-card"><i class="bi bi-lightning-charge"></i><h6>Green Energy</h6></div>
+                        <div class="col-4 col-md-2 small-icon-card"><i class="bi bi-buildings"></i><h6>Industrial Parks</h6></div>
+                        <div class="col-4 col-md-2 small-icon-card"><i class="bi bi-shield-check"></i><h6>AI Governance</h6></div>
+                        <div class="col-4 col-md-12">
+                            <div class="bottom-icon-card">
+                                <i class="bi bi-people"></i><h6>Capital & Investors Platform</h6>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-6">
+                <div class="info-box">
+                    <h3 class="section-title fs-4">PLATFORM OUTCOMES</h3>
+                    <div class="row">
+                        <div class="col-6 col-md-3 small-icon-card"><i class="bi bi-bar-chart"></i><h6>Scalable Infrastructure Models</h6><p>Build platforms, not just projects.</p></div>
+                        <div class="col-6 col-md-3 small-icon-card"><i class="bi bi-shield"></i><h6>De-Risked Capital Deployment</h6><p>Aligned risk, returns & real-world impact.</p></div>
+                        <div class="col-6 col-md-3 small-icon-card"><i class="bi bi-gear"></i><h6>Integrated Execution</h6><p>One platform. One ecosystem. One outcome.</p></div>
+                        <div class="col-6 col-md-3 small-icon-card"><i class="bi bi-globe"></i><h6>Long-Term Value Creation</h6><p>Sustainable impact for generations.</p></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="trust-section mt-4">
+            
+            <div class="row align-items-center">
+                <div class="col-lg-6">
+                    <h5>Trusted By Partners and Institutions</h5>
+                    <div class="row g-3">
+                        <div class="col-3  trust-item"><i class="bi bi-bank"></i><span>Government Bodies</span></div>
+                        <div class="col-3 trust-item"><i class="bi bi-people"></i><span>Institutional Investors</span></div>
+                        <div class="col-3 trust-item"><i class="bi bi-globe"></i><span>Finance Institutions</span></div>
+                        <div class="col-3 trust-item"><i class="bi bi-people"></i><span>Industry Leaders</span></div>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="quote">
+                        " NSV is building the integration layer that India’s infrastructure transformation demands."
+                        <br><span>— Deepak Chaudhari, Founder</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<section class="bottom-cta">
+    <div class="container">
+        <div class="row align-items-center">
+            <div class="col-lg-6">
+                <h2>Let’s build India’s infrastructure future,<br> together.</h2>
+                <p>Partner. Invest. Build platforms that create lasting impact.</p>
+            </div>
+
+            <div class="col-lg-6 text-lg-end">
+                <a href="#" class="btn-gold">PARTNER WITH NSV <i class="bi bi-arrow-right"></i></a>
+                <a href="#" class="btn-outline-gold">EXPLORE PLATFORM <i class="bi bi-arrow-right"></i></a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<footer class="footer">
+    <div class="container">
+
+        <div class="footer-main">
+            <div class="row g-4">
+
+                <!-- LOGO -->
+                <div class="col-lg-2 col-md-6 footer-col">
+                    <div class="footer-logo">
+                        <img src="images/logo.jpg" class="img-fluid">
+                    </div>
+                    <p>The infrastructure platform orchestrating policy, capital & execution.</p>
+
+                    <div class="social-icons">
+                        <a href="#"><i class="bi bi-linkedin"></i></a>
+                        <a href="#"><i class="bi bi-twitter-x"></i></a>
+                        <a href="#"><i class="bi bi-youtube"></i></a>
+                    </div>
+                </div>
+
+                <!-- QUICK LINKS (2 PART) -->
+                <div class="col-lg-3 col-md-6 footer-col">
+                    <h5>QUICK LINKS</h5>
+                    <div class="quick-links">
+                        <div>
+                            <a href="#">Home</a>
+                            <a href="#">About Us</a>
+                            <a href="#">Platform</a>
+                            <a href="#">Sectors</a>
+                        </div>
+                        <div>
+                            <a href="#">Investors</a>
+                            <a href="#">Insights</a>
+                            <a href="#">Careers</a>
+                            <a href="#">Contact</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- PLATFORM -->
+                <div class="col-lg-2 col-md-6 footer-col">
+                    <h5>PLATFORM</h5>
+                    <a href="#">Why NSV</a>
+                    <a href="#">Platform Model</a>
+                    <a href="#">Sectors</a>
+                    <a href="#">Partner With Us</a>
+                </div>
+
+                <!-- CONTACT -->
+                <div class="col-lg-3 col-md-6 footer-col">
+                    <h5>CONTACT</h5>
+
+                    <p class="contact-item">
+                        <i class="bi bi-geo-alt"></i>
+                        <span>Regus Magnum Business Centre<br>
+                        Level 11, Platina, BKC, Mumbai 400051</span>
+                    </p>
+
+                    <p class="contact-item">
+                        <i class="bi bi-telephone"></i>
+                        <span>+91 22 6884 1746</span>
+                    </p>
+
+                    <p class="contact-item">
+                        <i class="bi bi-envelope"></i>
+                        <span>deepak.chaudhari@nexusstrategic.in</span>
+                    </p>
+
+                    <p class="contact-item">
+                        <i class="bi bi-globe"></i>
+                        <span>nexusstrategic.in</span>
+                    </p>
+                </div>
+
+                <!-- SUBSCRIBE -->
+                <div class="col-lg-2 col-md-6 footer-col border-0">
+                    <h5>STAY CONNECTED</h5>
+                    <p>Subscribe to our insights and platform updates.</p>
+                    <a href="#" class="subscribe-btn">SUBSCRIBE</a>
+                </div>
+
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>© 2025 Nexus Strategic Ventures Pvt. Ltd. All Rights Reserved.</p>
+            <div>
+                <a href="#">Privacy Policy</a> |
+                <a href="#">Terms of Use</a> |
+                <a href="#">Sitemap</a>
+            </div>
+        </div>
+
+    </div>
+</footer>
+
+<script src="js/aos.js"></script>
+<script src="js/bootstrap.bundle.min.js"></script>
+<script src="js/main.js"></script>
+<script src="js/swiper-bundle.min.js"></script>
+
+</body>
+</html>
