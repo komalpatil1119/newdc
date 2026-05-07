@@ -4654,3 +4654,115 @@ textarea.form-control{
       display: none;
     }
   }
+  .privacy-policy-section {
+    background: #050505;
+    color: #d9d9d9;
+    padding: 0px 0 20px;
+    font-family: Arial, sans-serif;
+}
+
+.privacy-box {
+    background: #0d0d0d;
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    padding: 50px 50px 0px;
+    border-radius: 18px;
+}
+
+.privacy-box h1 {
+    color: #ffffff;
+    font-size: 42px;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+.privacy-box h4 {
+    color: #d8b45b;
+    font-size: 22px;
+    margin-bottom: 10px;
+}
+
+.effective-date {
+    color: #aaa;
+    margin-bottom: 30px;
+}
+
+.privacy-box h3 {
+    color: #d8b45b;
+    font-size: 24px;
+    margin-top: 0px;
+    margin-bottom: 15px;
+}
+
+.privacy-box h5 {
+    color: #ffffff;
+    font-size: 18px;
+    margin-top: 20px;
+}
+
+.privacy-box p {
+    color: #cfcfcf;
+    line-height: 1.8;
+    font-size: 16px;
+}
+
+.privacy-box ul {
+    padding-left: 20px;
+    margin-bottom: 20px;
+}
+
+.privacy-box ul li {
+    margin-bottom: 10px;
+    line-height: 1.7;
+}
+
+.check-list {
+    list-style: none;
+    padding-left: 0 !important;
+}
+
+.check-list li::before {
+    content: "✓";
+    color: #d8b45b;
+    font-weight: bold;
+    margin-right: 10px;
+}
+
+.contact-box {
+    background: #151515;
+    padding: 30px;
+    border-radius: 14px;
+    margin-top: 40px;
+    border-left: 4px solid #d8b45b;
+}
+
+.contact-box a {
+    color: #d8b45b;
+    text-decoration: none;
+}
+
+.footer-line {
+    margin-top: 35px;
+    padding-top: 20px;
+    border-top: 1px solid rgba(255,255,255,0.1);
+    color: #aaa;
+    text-align: center;
+    font-size: 14px;
+}
+
+@media (max-width: 767px) {
+    .privacy-policy-section {
+        padding: 0px 0;
+    }
+
+    .privacy-box {
+        padding: 25px;
+    }
+
+    .privacy-box h1 {
+        font-size: 32px;
+    }
+
+    .privacy-box h3 {
+        font-size: 21px;
+    }
+}
