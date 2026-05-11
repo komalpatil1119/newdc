@@ -160,7 +160,7 @@ a {
 }
 
 .btn-outline-gold {
-    border: 1px solid #777;
+    border: 1px solid #d7a84ba1;
     color: #fff;
     padding: 14px 26px;
     font-weight: 700;
@@ -579,29 +579,60 @@ a {
 /* ECOSYSTEM */
 .ecosystem-section {
     background: #090b0f;
-    text-align: center;
-    padding: 55px 0;
+    padding: 55px 0 10px;
+}
+
+.ecosystem-row{
+    border: 2px solid rgb(215 168 75 / 61%);
 }
 
 .eco-item {
+    text-align: center;
     color: #fff;
-    border-right: 1px solid rgba(215,168,75,0.5);
-    padding: 18px 10px;
-}
-
-.eco-item:last-child {
-    border-right: none;
+    padding: 25px 15px;
+    border-right: 2px solid rgb(215 168 75 / 61%);
+    height: 100%;
 }
 
 .eco-item i {
     color: var(--gold);
-    font-size: 40px;
-    margin-bottom: 12px;
+    font-size: 42px;
+    margin-bottom: 15px;
+    display: block;
 }
 
 .eco-item h6 {
     font-size: 13px;
     margin: 0;
+    line-height: 1.6;
+}
+.ecosystem-row .col:last-child .eco-item{
+    border-right: none !important;
+}
+@media(max-width:767px){
+    .ecosystem-row {
+        border: none;
+        margin-left: 0px !important;
+    }
+    .ecosystem-row .col{
+        flex: 0 0 50%;
+        max-width: 50%;
+        margin-bottom: 15px;
+    }
+    .ecosystem-section .eco-item {
+        border: 1px solid rgba(215, 168, 75, 0.5);
+    }
+    .ecosystem-row .col:last-child{
+        flex: 0 0 100%;
+        max-width: 100%;
+        border-right: none !important;
+        border-bottom: none !important;
+    }
+
+    .ecosystem-row .col:last-child .eco-item{
+        border-right: none !important;
+        border-bottom: none !important;
+    }
 }
 
 /* CTA */
@@ -1272,8 +1303,8 @@ a {
     align-items: center;
     justify-content: center;
     gap: 22px;
-    border-top: 1px solid rgba(255,255,255,.06);
-    padding-top: 28px;
+    border:2px solid rgb(201 154 59 / 63%);
+    padding: 28px;
 }
 
 .operating-card {
@@ -1597,7 +1628,7 @@ a {
 .section-title-line::after {
     content: "";
     height: 1px;
-    background: rgba(201,154,59,.35);
+    background: rgb(215 168 75);
     flex: 1;
 }
 
@@ -1615,7 +1646,7 @@ a {
 /* STRATEGIC CARDS */
 .strategy-card {
     min-height: 155px;
-    border: 1px solid rgba(201,154,59,0.35);
+    border: 2px solid rgb(201 154 59 / 63%);
     background: #0d1116;
     border-radius: 6px;
     padding: 28px 25px;
@@ -1785,7 +1816,7 @@ a {
     border: 2px solid #8b6423;
     border-radius: 8px;
     overflow: hidden;
-    min-height: 480px;
+    min-height: 420px;
   }
   
   .focus-card img {
@@ -1894,9 +1925,11 @@ a {
     background: #020507;
     padding: 40px 0;
   }
-  
+  .who-partner a{
+    padding: 5px 10px;
+  }
   .why-sector-box {
-    width: 96%;
+    width: 95%;
     margin: auto;
     border: 2px solid #7b561e;
     border-radius: 8px;
@@ -1943,7 +1976,9 @@ a {
     justify-content: center;
     align-items: center;
   }
-  
+  .why-sector-item h6{
+    color: #fff;
+  }
   .why-sector-item:last-child {
     border-right: none;
   }
@@ -1957,7 +1992,7 @@ a {
   
   .why-sector-item p {
     margin: 0;
-    color: #eeeeee;
+    color: #afafaf;
     font-size: 15px;
     line-height: 1.45;
     font-family: Arial, sans-serif;
@@ -2017,7 +2052,7 @@ a {
   
   /* LEFT SIDE */
   .partner-left {
-    padding: 10px 20px;
+    padding: 20px 20px;
     background: #030507;
   }
   
@@ -2139,7 +2174,7 @@ a {
   .investor-card {
     text-align: center;
     padding: 20px;
-    border-right: 1px solid rgba(255,255,255,0.1);
+    border-right: 1px solid rgb(255 255 255 / 24%);
   }
   
   .investor-card:last-child {
@@ -2288,7 +2323,7 @@ a {
   .focus-card1 {
     position: relative;
     overflow: hidden;
-    border: 1px solid rgba(212,160,23,0.3);
+    border: 2px solid rgb(123 86 30);
     border-radius: 10px;
   }
   
@@ -2367,7 +2402,7 @@ a {
     padding:25px 0;
 }
 .insights-wrapper{
-    border:1px solid rgba(204,138,35,.35);
+    /* border:1px solid rgba(204,138,35,.35); */
     padding:20px;
 }
 .insight-tabs{
@@ -2409,7 +2444,7 @@ a {
 }
 .insight-card{
     background:#06090e;
-    border:1px solid rgba(204,138,35,.45);
+    border:2px solid rgb(204 138 35 / 67%);
     border-radius:4px;
     overflow:hidden;
     height:100%;
@@ -2518,7 +2553,7 @@ a {
     margin-right:12px;
 }
 .feature-card{
-    border:1px solid rgba(204,138,35,.45);
+    border:2px solid rgba(204,138,35,.45);
     padding:14px;
     margin-bottom:35px;
 }
@@ -2623,7 +2658,7 @@ a {
 .contact-card{
     height:100%;
     min-height:200px;
-    border:1px solid rgba(226,163,58,.35);
+    border:2px solid #7b561e;
     background:rgba(8,12,16,.85);
     padding:28px 18px;
     text-align:center;
@@ -2703,7 +2738,7 @@ textarea.form-control{
 }
 .inquiry-box{
     border-left:1px solid rgba(226,163,58,.35);
-    padding-left:35px;
+    padding-left:15px;
 }
 .inquiry-box p{
     color:#fff;
@@ -2804,7 +2839,7 @@ textarea.form-control{
 
 .hero-content h1{
     font-family: sans-serif;
-    font-size: 45px;
+    font-size: 47px;
     line-height: 1.08;
     margin-bottom: 15px;
 }
@@ -2945,7 +2980,7 @@ textarea.form-control{
 
 .contact-cta-box{
     min-height:230px;
-    border:1px solid rgba(226,163,58,.45);
+    border:2px solid rgba(226,163,58,.45);
     border-radius:6px;
     overflow:hidden;
     background:#05080b;
@@ -2961,9 +2996,18 @@ textarea.form-control{
     background-size:cover;
     background-position:left center;
 }
+.cta-globe1{
+    min-height:230px;
+    height:100%;
+    background:
+        linear-gradient(90deg, rgba(5,8,11,0) 0%, rgba(5,8,11,.35) 65%, #05080b 100%),
+        url("../images/partner-invest-cta.jpeg");
+    background-size:cover;
+    background-position:left center;
+}
 
 .cta-content{
-    padding:45px 35px;
+    padding:15px 35px;
 }
 
 .cta-content h2{
@@ -3039,7 +3083,7 @@ textarea.form-control{
     flex:1;
 }
 .invest-benefits{
-    border:1px solid rgba(217,154,50,.35);
+    border:2px solid rgb(217 154 50 / 49%);
     background:#06090e;
     padding:25px 10px;
 }
@@ -3047,7 +3091,7 @@ textarea.form-control{
     text-align:center;
     padding:0 20px;
     height:100%;
-    border-right:1px solid rgba(217,154,50,.22);
+    border-right:2px solid rgba(217,154,50,.22);
 }
 .benefit-card.last{
     border-right:0;
@@ -3071,9 +3115,9 @@ textarea.form-control{
 }
 
 .form-panel{
-    border: 1px solid rgba(217, 154, 50, .3);
+    border: 2px solid rgb(217 154 50 / 43%);
     background: #06090e;
-    padding: 28px 20px 45px;
+    padding: 20px 20px 20px;
     /* height: 100%; */
 }
 .left-heading{
@@ -3084,7 +3128,7 @@ textarea.form-control{
     display:flex;
     align-items:center;
     gap:15px;
-    margin-bottom:22px;
+    margin-bottom:5x;
 }
 .left-heading:after{
     content:"";
@@ -3197,8 +3241,8 @@ textarea.form-control{
     margin:0;
 }
 .quote-box{
-    border:1px solid rgba(217,154,50,.35);
-    padding:28px;
+    border: 2px solid rgb(201 154 59 / 63%);
+    padding: 28px 20px;
     text-align:center;
     background:linear-gradient(135deg, rgba(217,154,50,.08), transparent);
 }
@@ -3218,7 +3262,7 @@ textarea.form-control{
 
 .legacy-box{
     margin-top:22px;
-    border:1px solid rgba(217,154,50,.35);
+    border:2px solid rgb(217 154 50 / 43%);
     background:#06090e;
     padding:28px 25px;
 }
@@ -3564,7 +3608,7 @@ textarea.form-control{
 .form-select,
 .form-control{
     background:#06090e;
-    border:1px solid rgba(255,255,255,.35);
+    border:1px solid rgb(84 64 30);
     color:#ddd;
     height:48px;
     border-radius:3px;
@@ -3766,14 +3810,19 @@ textarea.form-control{
 .section-title::before{
     left:34%;
 }
-
+.investor-section .section-title::before {
+    left: 25%;
+}
+.investor-section .section-title::after {
+    right: 25%;
+}
 .section-title::after{
     right:34%;
 }
 
 .offer-card{
     background:#05080c;
-    border:1px solid rgba(214,163,71,0.35);
+    border:2px solid #7b561e;
     border-radius:6px;
     padding:35px 28px;
     height:100%;
@@ -3844,15 +3893,22 @@ textarea.form-control{
 .offer-list li i{
     color:#d6a347;
     font-size:14px;
-    margin-top:4px;
 }
 
 @media(max-width:991px){
-
-    .offer-card{
-        padding:30px 22px;
+    .offer-list li{
+        color: #d5d5d5;
+        font-size: 13px;
+        gap: 0px;
     }
-
+    .offer-card{
+        padding:30px 10px;
+    }
+    .section-title {
+        text-align: center;
+        margin-bottom: 24px;
+        position: relative;
+    }
     .offer-card h3{
         font-size:24px;
     }
@@ -3866,22 +3922,32 @@ textarea.form-control{
 @media(max-width:576px){
 
     .offer-section{
-        padding:60px 0;
+        padding:60px 0 0;
     }
 
     .offer-card h3{
-        font-size:22px;
+        font-size:15px;
     }
 
     .offer-card p{
-        font-size:15px;
+        font-size:13px;
+    }
+    .small-line {
+        width: 45px;
+        height: 1px;
+        background: #d6a347;
+        margin-bottom: 15px;
     }
 }
 .industry-section {
-    padding: 80px 20px;
+    padding:20px 20px;
     background: #040608;
 }
-
+@media (min-width: 1200px) {
+    .container, .container-lg, .container-md, .container-sm, .container-xl {
+        max-width: 1200px;
+    }
+}
 .industry-heading {
     display: flex;
     align-items: center;
@@ -3909,7 +3975,7 @@ textarea.form-control{
     overflow: hidden;
     border-radius: 6px;
     height: 220px;
-    border: 1px solid rgba(214, 163, 71, 0.45);
+    border: 2px solid #7b561e;
     transition: 0.4s ease;
 }
 
@@ -3979,7 +4045,7 @@ textarea.form-control{
 @media(max-width:576px) {
 
     .industry-section {
-        padding: 60px 10px;
+        padding: 10px 10px;
     }
 
     .industry-heading h2 {
@@ -4341,7 +4407,7 @@ textarea.form-control{
 .explore-card,
 .partner-card{
     background: #06090b;
-    border: 1px solid #7b561e;
+    border:2px solid #7b561e;
     padding: 10px 10px;
     text-align: center;
     min-height: 220px;
@@ -4372,14 +4438,14 @@ textarea.form-control{
 
 .track-record-wrap{
     background:#06090b;
-    border:1px solid #7b561e;
+    border:2px solid #7b561e;
     margin-top:25px;
     padding:25px 10px;
 }
 
 .track-box{
     text-align:center;
-    border-right:1px solid #7b561e;
+    border-right:2px solid #7b561e;
     padding:10px 15px;
     min-height:120px;
 }
@@ -4564,7 +4630,7 @@ textarea.form-control{
   
   .interest-card {
     height: 200px;
-    border: 1px solid #7b561e;
+    border: 2px solid #7b561e;
     border-radius: 4px;
     overflow: hidden;
     background-size: cover;
@@ -4765,4 +4831,67 @@ textarea.form-control{
     .privacy-box h3 {
         font-size: 21px;
     }
+}
+.select-wrapper{
+    position: relative;
+}
+
+.select-wrapper .form-select{
+    height: 55px;
+    padding-right: 45px;
+    box-shadow: none;
+}
+
+.select-wrapper i{
+    position: absolute;
+    top: 50%;
+    right: 15px;
+    transform: translateY(-50%);
+    font-size: 22px;
+    color: #666;
+    pointer-events: none;
+}
+.success-popup{
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    background: #0f1720;
+    padding: 18px 22px;
+    border-radius: 12px;
+    z-index: 9999;
+    min-width: 300px;
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(-20px);
+    transition: 0.4s ease;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+    border-left: 4px solid #d7a84b;
+}
+
+.success-popup.show{
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+}
+
+.popup-content{
+    text-align: left;
+}
+
+.popup-content i{
+    font-size: 40px;
+    color: #d7a84b;
+    margin-bottom: 10px;
+    display: block;
+}
+
+.popup-content h5{
+    color: #fff;
+    margin-bottom: 5px;
+}
+
+.popup-content p{
+    color: #cfcfcf;
+    margin: 0;
+    font-size: 14px;
 }
